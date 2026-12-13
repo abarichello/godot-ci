@@ -20,6 +20,9 @@ case "$MINOR_VERSION" in
     "4.5" | "4.6" | "4.7")
         echo "mcr.microsoft.com/dotnet/sdk:9.0-noble"
         ;;
+    "4.8")
+        echo "mcr.microsoft.com/dotnet/sdk:10.0-noble"
+        ;;
     *)
         echo "Unknown Godot version: '$MINOR_VERSION'"
         exit 1
